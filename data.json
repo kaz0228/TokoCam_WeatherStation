@@ -1,39 +1,23 @@
 {
- "stamp": "2026/12/07 12:00",
+ "stamp": "2026/12/07 12:10",
  "latest": {
-  "timestamp": "2026-12-07 12:00",
+  "timestamp": "2026-12-07 12:10",
   "date": "2026-12-07",
-  "time": "12/07 12:00",
-  "temperature": 12.0,
+  "time": "12/07 12:10",
+  "temperature": 11.9,
   "globe_temp": 12.6,
-  "humidity": 98.7,
-  "wind": 1.6,
-  "wind_deg": 43.0,
-  "wind_dir": "北東",
-  "solar": 66.412,
-  "sw_down": 58.435,
-  "sw_up": 6.961,
-  "lw_down": 375.866,
-  "lw_up": 378.756,
+  "humidity": 98.8,
+  "wind": 1.8,
+  "wind_deg": 303.0,
+  "wind_dir": "西北西",
+  "solar": 89.801,
+  "sw_down": 79.164,
+  "sw_up": 9.649,
+  "lw_down": 375.502,
+  "lw_up": 379.195,
   "soil_heat": 2.401
  },
  "history": [
-  {
-   "time": "12/06 12:00",
-   "timestamp": "2026-12-06 12:00",
-   "temperature": 13.4,
-   "globe_temp": 18.1,
-   "humidity": 79.3,
-   "wind": 2.0,
-   "wind_deg": 271.0,
-   "solar": 240.647,
-   "sw_down": 209.042,
-   "sw_up": 32.545,
-   "lw_down": 350.336,
-   "lw_up": 391.211,
-   "soil_heat": 4.807,
-   "wind_dir": "西"
-  },
   {
    "time": "12/06 12:10",
    "timestamp": "2026-12-06 12:10",
@@ -2337,6 +2321,22 @@
    "lw_up": 378.756,
    "soil_heat": 2.401,
    "wind_dir": "北東"
+  },
+  {
+   "time": "12/07 12:10",
+   "timestamp": "2026-12-07 12:10",
+   "temperature": 11.9,
+   "globe_temp": 12.6,
+   "humidity": 98.8,
+   "wind": 1.8,
+   "wind_deg": 303.0,
+   "solar": 89.801,
+   "sw_down": 79.164,
+   "sw_up": 9.649,
+   "lw_down": 375.502,
+   "lw_up": 379.195,
+   "soil_heat": 2.401,
+   "wind_dir": "西北西"
   }
  ]
 }
