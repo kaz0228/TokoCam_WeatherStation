@@ -1,39 +1,23 @@
 {
- "stamp": "2026/12/20 21:00",
+ "stamp": "2026/12/20 21:10",
  "latest": {
-  "timestamp": "2026-12-20 21:00",
+  "timestamp": "2026-12-20 21:10",
   "date": "2026-12-20",
-  "time": "12/20 21:00",
+  "time": "12/20 21:10",
   "temperature": 0.0,
   "globe_temp": -0.2,
   "humidity": 99.9,
-  "wind": 1.4,
-  "wind_deg": 251.0,
-  "wind_dir": "西南西",
-  "solar": -0.363,
-  "sw_down": -0.279,
-  "sw_up": 0.0,
-  "lw_down": 314.312,
-  "lw_up": 314.38,
+  "wind": 1.9,
+  "wind_deg": 264.0,
+  "wind_dir": "西",
+  "solar": -0.389,
+  "sw_down": -0.307,
+  "sw_up": 0.019,
+  "lw_down": 314.28,
+  "lw_up": 314.376,
   "soil_heat": -9.071
  },
  "history": [
-  {
-   "time": "12/19 21:00",
-   "timestamp": "2026-12-19 21:00",
-   "temperature": 7.5,
-   "globe_temp": 6.4,
-   "humidity": 81.4,
-   "wind": 1.2,
-   "wind_deg": 282.0,
-   "solar": -2.075,
-   "sw_down": -0.62,
-   "sw_up": 1.814,
-   "lw_down": 316.474,
-   "lw_up": 340.567,
-   "soil_heat": -5.445,
-   "wind_dir": "西北西"
-  },
   {
    "time": "12/19 21:10",
    "timestamp": "2026-12-19 21:10",
@@ -2321,6 +2305,22 @@
    "lw_up": 314.38,
    "soil_heat": -9.071,
    "wind_dir": "西南西"
+  },
+  {
+   "time": "12/20 21:10",
+   "timestamp": "2026-12-20 21:10",
+   "temperature": 0.0,
+   "globe_temp": -0.2,
+   "humidity": 99.9,
+   "wind": 1.9,
+   "wind_deg": 264.0,
+   "solar": -0.389,
+   "sw_down": -0.307,
+   "sw_up": 0.019,
+   "lw_down": 314.28,
+   "lw_up": 314.376,
+   "soil_heat": -9.071,
+   "wind_dir": "西"
   }
  ]
 }
